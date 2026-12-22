@@ -17,7 +17,7 @@ seu sim.
 | Raio-x | uma conta inteira antes de mexer | [raio-x](agentes/raio-x.md) |
 | Subidor | subir campanha nova no Meta pela pasta do Drive | [subidor](agentes/subidor.md) |
 | Otimizador Meta | pausar, ligar e mudar verba, raio, datas, nomes, texto e imagem no que já está no ar | [otimizador-meta](agentes/otimizador-meta.md) |
-| Otimizador Google | termo, palavra, verba, teto de CPC e rede | [otimizador-google](agentes/otimizador-google.md) |
+| Otimizador Google | termo, palavra, verba, lance, rede e pausar ou ligar campanha | [otimizador-google](agentes/otimizador-google.md) |
 | Pré-Reunião | parecer do cliente para a reunião | [pre-reuniao](agentes/pre-reuniao.md) |
 | Pós-Reunião | ata vira combinado com dono e texto pronto | [pos-reuniao](agentes/pos-reuniao.md) |
 | Organizador | pedidos do Slack separados por agente | [organizador](agentes/organizador.md) |
@@ -91,6 +91,6 @@ Nunca cole senha, token, número de cartão ou dado de paciente na conversa. Se 
 | O Subidor não lê as artes | O link tem que ser da **pasta** de artes no Google Drive, aberta para "qualquer pessoa com o link" |
 | A subida voltou como "falhou" | A IA mostra o erro em uma linha e o que fazer. Erro de permissão na conta ou na página do Meta: avise a Agile |
 | A subida demora | Leva alguns minutos. Pergunte `como está a subida?` antes de pedir de novo, para não duplicar |
-| Pediu algo que o conector ainda não faz (separar em ABO o que já está no ar, duplicar, apagar; no Google, subir ou pausar campanha, adicionar palavra exata e trocar a estratégia de lance) | O agente te dá o número e o passo para fazer no Gerenciador ou no Google Ads |
+| Pediu algo que o conector ainda não faz (separar em ABO o que já está no ar, duplicar, apagar; no Google, criar campanha nova) | O agente te dá o número e o passo para fazer no Gerenciador ou no Google Ads |
 
 Dúvida que não está aqui: pergunte para a própria IA na pasta. Problema de acesso: fale com a Agile.
