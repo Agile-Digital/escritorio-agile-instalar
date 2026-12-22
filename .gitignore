@@ -1,0 +1,8 @@
+# A memória do analista fica no computador dele, fora do repositório.
+/eu.md
+clientes/*
+!clientes/LEIA.md
+diario/*
+!diario/LEIA.md
+.env
+.env.*
