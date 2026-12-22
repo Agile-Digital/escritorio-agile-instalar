@@ -15,7 +15,7 @@ seu sim.
 | Resumo do Dia | abrir o dia: o que quebrou e o que é seu hoje | [resumo-do-dia](agentes/resumo-do-dia.md) |
 | Ronda | quem está quebrado na carteira | [ronda](agentes/ronda.md) |
 | Raio-x | uma conta inteira antes de mexer | [raio-x](agentes/raio-x.md) |
-| Subidor | subir campanha nova no Meta pela pasta do Drive | [subidor](agentes/subidor.md) |
+| Subidor | subir no Meta o criativo liberado no Slack ou pela pasta do Drive | [subidor](agentes/subidor.md) |
 | Otimizador Meta | pausar, ligar, mudar verba, raio, datas, nomes, texto e imagem, separar em ABO, duplicar | [otimizador-meta](agentes/otimizador-meta.md) |
 | Otimizador Google | termo, palavra, verba, lance, rede e campanha (pausar, ligar, criar) | [otimizador-google](agentes/otimizador-google.md) |
 | Pré-Reunião | parecer do cliente para a reunião | [pre-reuniao](agentes/pre-reuniao.md) |
@@ -40,7 +40,8 @@ seu sim.
 
 1. Abra uma conversa nova na pasta e escreva `bom dia`.
 2. As boas-vindas começam sozinhas (5 minutos, quase tudo de marcar): confirma o seu nome, a sua carteira e os
-   seus números (CPL alvo, peças por conjunto e outros). Sem isso os agentes não abrem.
+   seus números (CPL alvo, peças por conjunto e outros) e testa cada ferramenta que você usa (Slack, Drive,
+   ClickUp, Notion) para ver se está conectada de verdade. Sem isso os agentes não abrem.
 3. Termine com o Resumo do Dia: `resumo do dia`.
 
 Dali em diante, a pasta guarda o que a IA aprende com você: `eu.md` (o seu jeito de trabalhar), `clientes/` (uma
