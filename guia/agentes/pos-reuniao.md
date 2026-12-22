@@ -18,7 +18,8 @@ A lista separada por dono:
 - **Gerenciador:** pedido para o Otimizador ou o Subidor.
 - **Cliente ficou de mandar:** com a cobrança pronta.
 
-Com o ClickUp conectado e o seu sim, vira uma tarefa `[REUNIÃO] Cliente dd/mm` com subtarefas, sem duplicar.
+O combinado fica anotado na ficha do cliente, e a Pré-Reunião confere na próxima reunião. Com o ClickUp
+conectado e o seu sim, vira uma tarefa `[REUNIÃO] Cliente dd/mm` com subtarefas, sem duplicar.
 
 ## O que você pode mudar
 

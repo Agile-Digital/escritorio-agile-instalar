@@ -51,3 +51,9 @@ miniatura antes do seu sim. Anúncio de vídeo não troca a arte: o caminho é s
 
 Separar em ABO cria conjuntos novos, cada um com a sua verba: os novos ligam e o original pausa. Não funciona em
 campanha CBO. Duplicar copia campanha ou conjunto, e a cópia nasce pausada.
+
+## Rotinas do calendário
+
+- **Segunda:** chama o [Validade](validade.md) e sugere o [Estratégia](estrategia.md) para as contas mais fracas.
+- **Dia 1 do mês:** sugere repetir o vídeo institucional que foi bem no mês anterior.
+- **Dia 2 do mês:** chama a [Cobrança de saldo](cobranca-saldo.md).

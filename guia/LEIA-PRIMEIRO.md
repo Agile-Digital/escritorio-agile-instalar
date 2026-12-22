@@ -22,6 +22,10 @@ seu sim.
 | Pós-Reunião | ata vira combinado com dono e texto pronto | [pos-reuniao](agentes/pos-reuniao.md) |
 | Organizador | pedidos do Slack separados por agente | [organizador](agentes/organizador.md) |
 | Auditor | o que ficou esquecido e o que deu resultado | [auditor](agentes/auditor.md) |
+| Validade | o que vence, o que venceu e quem está sem nada no ar | [validade](agentes/validade.md) |
+| Cobrança de saldo | quem apaga antes da validade e o texto pronto | [cobranca-saldo](agentes/cobranca-saldo.md) |
+| Sem resultados | quem gastou sem contato e quem não gastou | [sem-resultados](agentes/sem-resultados.md) |
+| Estratégia | plano de 30 dias para uma conta fraca | [estrategia](agentes/estrategia.md) |
 | Minhas regras | ver e mudar os seus números | [minhas-regras](agentes/minhas-regras.md) |
 
 ## Instalar (uma vez, uns 10 minutos)

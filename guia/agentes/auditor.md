@@ -19,4 +19,5 @@ com o número.
 
 O que deu certo ou errado com número claro vai para a Agile como aprendizado.
 
-`meu placar` mostra quanto das mudanças que você confirmou deu resultado.
+`meu placar` mostra quanto das mudanças que você confirmou deu resultado. O Auditor usa o placar para dizer quais
+regras suas acertam e quais merecem revisão.
