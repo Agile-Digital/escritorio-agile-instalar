@@ -8,6 +8,7 @@ revisão.
 - `audita minha semana`
 - `o que eu esqueci de confirmar?`
 - `o que deu certo nos últimos 7 dias?`
+- `meu placar`
 
 ## O que volta
 
@@ -17,3 +18,5 @@ com o número.
 ## O que vale saber
 
 O que deu certo ou errado com número claro vai para a Agile como aprendizado.
+
+`meu placar` mostra quanto das mudanças que você confirmou deu resultado.

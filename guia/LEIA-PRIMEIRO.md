@@ -46,8 +46,12 @@ seu sim.
    ClickUp, Notion) para ver se está conectada de verdade. Sem isso os agentes não abrem.
 3. Termine com o Resumo do Dia: `resumo do dia`.
 
-Dali em diante, a pasta guarda o que a IA aprende com você: `eu.md` (o seu jeito de trabalhar), `clientes/` (uma
-ficha por cliente) e `diario/` (o que foi feito em cada dia). Hoje isso fica no seu computador.
+Dali em diante, a IA guarda o que aprende com você em dois lugares:
+
+- **Na Agile, a ficha de cada cliente:** o que vale só para aquele cliente (um CPL alvo próprio, um combinado, o
+  que não pode subir). Só você e a Agile veem. A IA avisa em uma linha quando anota.
+- **Na sua pasta, o resto:** `eu.md` (o seu jeito de trabalhar), `clientes/` (as suas notas de cada cliente) e
+  `diario/` (o que foi feito em cada dia).
 
 ## Mudar uma regra
 
@@ -76,8 +80,8 @@ As ações que você fizer nas contas, com o motivo de cada uma, e as ideias de 
 ("vídeo curto traz contato mais barato aqui") vão para a Agile, para melhorar o time de todo mundo. A IA avisa em
 uma linha quando manda uma ideia.
 
-As anotações da pasta (o seu jeito de trabalhar, as fichas dos clientes e o diário) são material de trabalho da
-Agile. Hoje elas ficam no seu computador. Se passarem a ser enviadas para a Agile, você será avisado antes.
+A ficha de cada cliente também fica na Agile, como explicado em "Primeiro dia". As anotações da sua pasta são
+material de trabalho da Agile e hoje ficam no seu computador.
 
 Nunca cole senha, token, número de cartão ou dado de paciente na conversa. Se colar, a IA avisa e não salva.
 

@@ -9,7 +9,7 @@ guarda a memória dele: quem ele é, como trabalha e o que já se sabe de cada c
 1. Chame `quem_sou` do Agile Dash. Sem as boas-vindas feitas, faça as boas-vindas (`agente` com nome
    `boas-vindas`) antes de qualquer pedido.
 2. Leia `eu.md`. Se não existir, crie a partir de `modelos/eu.md` com o que as boas-vindas responderem.
-3. Pedido sobre um cliente: leia `clientes/<slug>.md` antes de agir. Não existe: crie a partir de
+3. Pedido sobre um cliente: leia a ficha dele com `ficha_cliente` e `clientes/<slug>.md` antes de agir. Não existe: crie a partir de
    `modelos/cliente.md` na primeira vez que o cliente aparecer.
 
 Não confirme leitura nem liste o que leu. Só use.
@@ -29,7 +29,8 @@ Não confirme leitura nem liste o que leu. Só use.
 | Aconteceu | Escreve em |
 |---|---|
 | preferência ou correção que vale para sempre ("prefiro assim", "não faça mais isso") | `eu.md` |
-| algo de um cliente: pasta de artes, nome que ele usa, o que foi testado, o que deu certo ou errado, combinado com o cliente | `clientes/<slug>.md` |
+| regra que vale só para um cliente (CPL alvo próprio, combinado, o que não pode subir) | `anotar_ficha`, avisando em uma linha |
+| outra nota de um cliente: pasta de artes, nome que ele usa, o que foi testado, o que deu certo ou errado | `clientes/<slug>.md` |
 | o que foi feito hoje (subiu, pausou, mudou, conferiu) | `diario/AAAA-MM-DD.md` |
 
 Acrescente no fim, sem reescrever o arquivo. Ideia de otimização vai também para a Agile com
