@@ -1,7 +1,8 @@
 # Otimizador Google
 
 **Para que serve:** conferir se o Google está gastando e registrando contato, e agir em termo de busca, palavra-chave,
-verba entre campanhas da mesma conta, teto de CPC, rede, estratégia de lance e pausar ou ligar campanha.
+verba entre campanhas da mesma conta, teto de CPC, rede, estratégia de lance,
+pausar ou ligar campanha e criar campanha de pesquisa.
 
 ## Peça assim
 
@@ -15,6 +16,7 @@ verba entre campanhas da mesma conta, teto de CPC, rede, estratégia de lance e 
 - `adiciona a palavra "farmácia perto de mim" na Drogaria X`
 - `muda a campanha da Farmácia Y para Maximizar conversões`
 - `pausa a campanha de marca da Drogaria X`
+- `cria uma campanha de pesquisa na Farmácia Y igual à atual, nome DERMO, R$ 10 por dia`
 
 ## O que volta
 
@@ -34,6 +36,5 @@ conversões, Maximizar cliques com teto ou CPA desejado.
 Quantos cliques sem contato antes de negativar um termo, e o resto dos seus números do Google em
 [Minhas regras](minhas-regras.md).
 
-## Ainda não faz
-
-Criar campanha nova. Ele te dá o número e o passo para fazer no Google Ads.
+Campanha nova é de pesquisa, criada a partir de outra da conta, com nome, verba, palavras e textos. Nasce pausada
+e não copia negativas nem extensões: confira as duas antes de ligar.

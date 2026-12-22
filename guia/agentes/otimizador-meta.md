@@ -2,7 +2,7 @@
 
 **Para que serve:** cuidar do que já está no ar no Meta: achar o que gasta sem trazer conversa, pausar ou ligar
 anúncio, conjunto e campanha, mudar verba, raio, datas, nomes, texto e
-imagem do anúncio, pelos seus números.
+imagem do anúncio, separar em ABO e duplicar, pelos seus números.
 
 ## Peça assim
 
@@ -16,6 +16,8 @@ imagem do anúncio, pelos seus números.
 - `aumenta o raio do conjunto da Drogaria X para 5 km`
 - `muda o fim do conjunto de vídeo para 31/01`
 - `renomeia a campanha para OFERTAS JANEIRO`
+- `separa o conjunto da Drogaria X em ABO, R$ 10 por conjunto`
+- `duplica a campanha de Natal da Farmácia Y`
 - `troca o texto do anúncio da arte 3 por: <texto novo>`
 - `troca a imagem do anúncio 2 da Drogaria X pela arte nova desta pasta: <link>`
 - `sobe a verba do conjunto de vídeo da Farmácia Y para R$ 15 por dia`
@@ -36,8 +38,8 @@ O CPL alvo, quantos dias esperar antes de julgar um anúncio e o gasto mínimo p
 
 ## Ainda não faz
 
-Separar em ABO uma campanha que já está no ar, duplicar e apagar. Ele te dá o número e o passo para fazer no
-Gerenciador. Campanha que já terminou não religa: o caminho é campanha nova pelo Subidor.
+Apagar. Pausar já tira do ar; se quiser apagar, faça no Gerenciador. Campanha que já terminou não religa: o
+caminho é campanha nova pelo Subidor.
 
 ## O que vale saber
 
@@ -46,3 +48,6 @@ para conjunto ativo ou pausado.
 
 Trocar texto, título ou imagem mantém o mesmo anúncio, com o histórico de entrega. A imagem nova aparece em
 miniatura antes do seu sim. Anúncio de vídeo não troca a arte: o caminho é subir um anúncio novo.
+
+Separar em ABO cria conjuntos novos, cada um com a sua verba: os novos ligam e o original pausa. Não funciona em
+campanha CBO. Duplicar copia campanha ou conjunto, e a cópia nasce pausada.
