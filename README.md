@@ -1,8 +1,8 @@
 # Escritório Agile
 
 Escritório da Agile Digital Farma para o analista de tráfego. O time de agentes (Subidor, Otimizador Meta,
-Otimizador Google, Resumo do Dia, Pré-Reunião, Pós-Reunião, Organizador, Auditor) vem pronto do servidor da
-Agile: você instala uma vez, entra com o seu login do Dash e começa a usar na IA que você já usa.
+Otimizador Google, Resumo do Dia, Pré-Reunião, Pós-Reunião, Organizador, Auditor) vem pronto da Agile: você
+instala uma vez, entra com o seu login da Agile e começa a usar na IA que você já usa.
 
 Este repositório é o modelo da sua pasta **Escritorio-Agile**: as instruções para a IA e o lugar onde ela anota o
 que aprende com você (preferências, fichas dos clientes, diário). As anotações ficam, por enquanto, no seu
@@ -12,11 +12,11 @@ computador. Senha e token não ficam em lugar nenhum.
 
 No app do Claude, abra a aba **Code**, comece uma conversa nova em **Local** (não em Nuvem) e escolha a pasta
 **Documentos**, só para instalar. Cole o link deste repositório e peça: "instala o Escritório Agile". Depois,
-quando ela pedir, entre com o seu e-mail e senha do Dash. Esse login é o único passo seu.
+quando ela pedir, entre com o seu e-mail e senha da Agile. Esse login é o único passo seu.
 
 No Claude Code do terminal, no Codex ou no Gemini CLI, é só abrir a IA e fazer o mesmo pedido.
 
-Você não precisa usar o GitHub nem atualizar nada: os agentes chegam prontos pelo servidor. O que cada agente faz,
+Você não precisa usar o GitHub nem atualizar nada: os agentes chegam prontos pela Agile. O que cada agente faz,
 como pedir e os erros comuns estão no [guia](guia/LEIA-PRIMEIRO.md).
 
 ## Para a IA que vai instalar
@@ -75,7 +75,7 @@ mesmo endereço esconde o conector do claude.ai.
    claude mcp add --transport http -s user agile-dash https://pvgsedivnpinnitchtig.supabase.co/functions/v1/mcp
    ```
 2. Login: rode `claude mcp login agile-dash` (abre o navegador; sem navegador, `--no-browser` mostra o link).
-   O analista entra com o e-mail e a senha do Dash e clica em **Autorizar**. Alternativa: dentro da sessão,
+   O analista entra com o e-mail e a senha da Agile e clica em **Autorizar**. Alternativa: dentro da sessão,
    `/mcp`, escolher **agile-dash** e **Authenticate**.
 3. Abra o Claude Code dentro da pasta `Escritorio-Agile` (`cd` até ela e `claude`). Ele lê o `CLAUDE.md` e chama
    `quem_sou`.
@@ -90,7 +90,7 @@ comandos do conector; em qualquer lugar, a ferramenta `agente` traz o roteiro.
    codex mcp add agile-dash --url https://pvgsedivnpinnitchtig.supabase.co/functions/v1/mcp
    codex mcp login agile-dash
    ```
-2. O navegador abre o login do Dash: o analista entra e clica em **Autorizar**.
+2. O navegador abre o login da Agile: o analista entra e clica em **Autorizar**.
 3. Abra a IA dentro da pasta `Escritorio-Agile`: ela lê o `AGENTS.md` (Codex) ou o `GEMINI.md` (Gemini) e chama
    `quem_sou`.
 
@@ -106,10 +106,10 @@ comandos do conector; em qualquer lugar, a ferramenta `agente` traz o roteiro.
 
 ## O que o analista precisa saber
 
-- Você só vê e só mexe nos seus clientes do Dash.
+- Você só vê e só mexe nos seus clientes.
 - Para subir campanha, o link que o Subidor pede é o da pasta de artes do cliente no Google Drive.
 - Toda ação na conta mostra o resumo antes e só sai com o seu sim, com o motivo. Campanha nova nasce pausada.
 - As ações e as ideias de otimização que surgirem vão para a Agile, para melhorar o time.
-- A tela de login do Dash só autoriza a sua IA (no seu computador) ou o claude.ai. Se aparecer "Bloqueado",
+- A tela de login da Agile só autoriza a sua IA (no seu computador) ou o claude.ai. Se aparecer "Bloqueado",
   recuse e avise a Agile.
-- Acesso desligado: quem liga é a Agile, no Dash.
+- Acesso desligado: quem liga é a Agile.

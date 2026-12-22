@@ -1,7 +1,7 @@
 # Guia do Escritório Agile
 
 **Você não precisa usar o GitHub, instalar nada de novo depois do primeiro dia nem atualizar nada.** Os agentes
-moram no servidor da Agile e chegam sempre na versão mais nova. Este repositório só serve para a sua IA baixar a
+vêm da Agile e chegam sempre na versão mais nova. Este repositório só serve para a sua IA baixar a
 pasta **Escritorio-Agile** uma vez.
 
 ## O que é
@@ -32,7 +32,7 @@ seu sim.
 3. Ela baixa a pasta **Escritorio-Agile** para a sua pasta de usuário. Se você já tinha uma, ela vira
    **Escritorio-Agile-backup** e nada se perde.
 4. No app do Claude: **Customize > Connectors > Adicionar conector personalizado**, nome **Agile Dash**, endereço
-   que a IA te passar. Clique em **Conectar**, entre com o e-mail e a senha do Dash e em **Autorizar**.
+   que a IA te passar. Clique em **Conectar**, entre com o e-mail e a senha da Agile e em **Autorizar**.
    Esse login é o único passo seu.
 5. A partir daí, sempre: aba **Code**, conversa nova, **Local**, pasta **Escritorio-Agile** selecionada.
 
@@ -60,9 +60,9 @@ Preferência que vale para sempre a IA anota sozinha e te mostra a linha salva.
 
 ## O que sempre vale
 
-- Você só vê e só mexe nos seus clientes do Dash.
+- Você só vê e só mexe nos seus clientes.
 - Nada muda na conta sem o seu sim naquela conversa. A IA mostra o que vai fazer e pergunta "Confirma?".
-- Quando a IA pedir permissão para `decidir_proposta`, aprove uma vez de cada vez. **Nunca marque "sempre
+- Quando a IA pedir permissão para confirmar uma ação na conta, aprove uma vez de cada vez. **Nunca marque "sempre
   permitir"**: é o seu sim que põe a ação na conta.
 - Campanha nova sobe pausada. Você liga quando quiser.
 - Você decide. O agente sugere o padrão da casa e avisa em uma linha quando vê risco, mas faz do seu jeito.
@@ -86,8 +86,8 @@ Nunca cole senha, token, número de cartão ou dado de paciente na conversa. Se 
 | "Faça as boas-vindas antes" ou ferramenta recusada | Escreva `faz as boas-vindas` e termine as perguntas |
 | Os agentes não leem a pasta (não sabem quem você é) | Conversa nova, ambiente **Local**, pasta **Escritorio-Agile** selecionada |
 | A tela de login mostra "Bloqueado" | Recuse e avise a Agile. Ela só autoriza a sua IA ou o claude.ai |
-| Falta cliente ou tem cliente que não é seu | Avise a Agile: a carteira é ajustada no Dash |
-| "Acesso desligado" | A Agile liga no Dash. Avise |
+| Falta cliente ou tem cliente que não é seu | Avise a Agile: ela ajusta a sua carteira |
+| "Acesso desligado" | Avise a Agile: ela religa |
 | O Subidor não lê as artes | O link tem que ser da **pasta** de artes no Google Drive, aberta para "qualquer pessoa com o link" |
 | A subida voltou como "falhou" | A IA mostra o erro em uma linha e o que fazer. Erro de permissão na conta ou na página do Meta: avise a Agile |
 | A subida demora | Leva alguns minutos. Pergunte `como está a subida?` antes de pedir de novo, para não duplicar |
