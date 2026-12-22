@@ -1,7 +1,7 @@
 # Otimizador Meta
 
-**Para que serve:** cuidar do que já está no ar no Meta: achar o que gasta sem trazer conversa e pausar ou ligar
-anúncio e conjunto e mudar a verba de campanha e de conjunto, pelos seus números.
+**Para que serve:** cuidar do que já está no ar no Meta: achar o que gasta sem trazer conversa, pausar ou ligar
+anúncio, conjunto e campanha, e mudar a verba de campanha e de conjunto, pelos seus números.
 
 ## Peça assim
 
@@ -11,6 +11,7 @@ anúncio e conjunto e mudar a verba de campanha e de conjunto, pelos seus númer
 - `pausa o conjunto da oferta de dezembro, já venceu`
 - `liga de novo o conjunto que eu pausei ontem`
 - `liga o anúncio da arte 2 da Drogaria X`
+- `pausa a campanha inteira da Farmácia Y`
 - `sobe a verba do conjunto de vídeo da Farmácia Y para R$ 15 por dia`
 - `passa R$ 5 do conjunto A para o B, mantendo o total`
 
@@ -18,6 +19,8 @@ anúncio e conjunto e mudar a verba de campanha e de conjunto, pelos seus númer
 
 - Na carteira: uma tabela `Cliente | Ação | Número` e "Quais registro?". Você escolhe várias de uma vez.
 - Num pedido direto: o que vai fazer em uma linha, com o número, e "Confirma?".
+- Na verba, a prévia mostra antes e depois ("R$ 20 para R$ 30 por dia") e avisa quando a mudança é grande o
+  bastante para reiniciar o aprendizado.
 - Depois do sim, ele confirma quando a ação foi feita na conta.
 
 ## O que você pode mudar
@@ -27,5 +30,6 @@ O CPL alvo, quantos dias esperar antes de julgar um anúncio e o gasto mínimo p
 
 ## Ainda não faz
 
-Mudar o raio, trocar arte, texto ou datas e separar em ABO uma campanha que já está no ar. Ele te dá o número e o passo para fazer no
+Mudar o raio, trocar arte, texto ou datas, renomear e separar em ABO uma campanha que já está no ar. Campanha que
+já terminou não religa: o caminho é campanha nova pelo Subidor. Ele te dá o número e o passo para fazer no
 Gerenciador.
