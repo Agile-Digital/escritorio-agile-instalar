@@ -1,7 +1,7 @@
 # Otimizador Meta
 
 **Para que serve:** cuidar do que já está no ar no Meta: achar o que gasta sem trazer conversa, pausar ou ligar
-anúncio, conjunto e campanha, e mudar a verba de campanha e de conjunto, pelos seus números.
+anúncio, conjunto e campanha, mudar verba, raio, datas e nomes, pelos seus números.
 
 ## Peça assim
 
@@ -12,6 +12,9 @@ anúncio, conjunto e campanha, e mudar a verba de campanha e de conjunto, pelos 
 - `liga de novo o conjunto que eu pausei ontem`
 - `liga o anúncio da arte 2 da Drogaria X`
 - `pausa a campanha inteira da Farmácia Y`
+- `aumenta o raio do conjunto da Drogaria X para 5 km`
+- `muda o fim do conjunto de vídeo para 31/01`
+- `renomeia a campanha para OFERTAS JANEIRO`
 - `sobe a verba do conjunto de vídeo da Farmácia Y para R$ 15 por dia`
 - `passa R$ 5 do conjunto A para o B, mantendo o total`
 
@@ -30,6 +33,10 @@ O CPL alvo, quantos dias esperar antes de julgar um anúncio e o gasto mínimo p
 
 ## Ainda não faz
 
-Mudar o raio, trocar arte, texto ou datas, renomear e separar em ABO uma campanha que já está no ar. Campanha que
-já terminou não religa: o caminho é campanha nova pelo Subidor. Ele te dá o número e o passo para fazer no
-Gerenciador.
+Trocar arte ou texto do anúncio e separar em ABO uma campanha que já está no ar. Ele te dá o número e o passo para
+fazer no Gerenciador. Campanha que já terminou não religa: o caminho é campanha nova pelo Subidor.
+
+## O que vale saber
+
+Raio vai de 1 a 80 km e vale para todos os pontos do mapa daquele conjunto. Data de fim no passado não vale, e o início só muda se o conjunto ainda não começou. Valem
+para conjunto ativo ou pausado.
