@@ -39,8 +39,10 @@ seu sim.
 ## Primeiro dia
 
 1. Abra uma conversa nova na pasta e escreva `bom dia`.
-2. As boas-vindas começam sozinhas (5 minutos, quase tudo de marcar): confirma o seu nome, a sua carteira e os
-   seus números (CPL alvo e outros) e testa cada ferramenta que você usa (Slack, Drive,
+2. As boas-vindas começam sozinhas (5 minutos, quase tudo de marcar): confirma o seu nome e a sua carteira, e você
+   faz seis escolhas, com o padrão da casa já marcado: CPL alvo, quando julgar um anúncio, estrutura ao subir (CBO
+   ou ABO), quando negativar termo no Google, de quanto em quanto tempo revisar a conta e se quer as análises em
+   resumo curto ou completas. Depois ela testa cada ferramenta que você usa (Slack, Drive,
    ClickUp, Notion) para ver se está conectada de verdade. Sem isso os agentes não abrem.
 3. Termine com o Resumo do Dia: `resumo do dia`.
 
