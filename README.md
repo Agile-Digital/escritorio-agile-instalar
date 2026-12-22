@@ -10,15 +10,23 @@ computador. Senha e token não ficam em lugar nenhum.
 
 ## Para o analista
 
-Cole o link deste repositório na sua IA (Claude Code, Codex ou Gemini CLI) e peça:
-"instala o Escritório Agile". Depois, quando ela pedir, entre com o seu e-mail e senha do Dash.
-Esse login é o único passo seu.
+No app do Claude, abra a aba **Code**, comece uma conversa nova em **Local** (não em Nuvem) e escolha a pasta
+**Documentos**, só para instalar. Cole o link deste repositório e peça: "instala o Escritório Agile". Depois,
+quando ela pedir, entre com o seu e-mail e senha do Dash. Esse login é o único passo seu.
 
-Você não precisa usar o GitHub nem atualizar nada: os agentes chegam prontos pelo servidor.
+No Claude Code do terminal, no Codex ou no Gemini CLI, é só abrir a IA e fazer o mesmo pedido.
+
+Você não precisa usar o GitHub nem atualizar nada: os agentes chegam prontos pelo servidor. O que cada agente faz,
+como pedir e os erros comuns estão no [guia](guia/LEIA-PRIMEIRO.md).
 
 ## Para a IA que vai instalar
 
 Faça só o bloco da IA em que você está rodando. Nunca peça senha nem token.
+
+**Antes de baixar, confira que você roda no computador do analista.** Se a sua pasta de usuário não é a de um
+Windows ou de um Mac (por exemplo, você está num servidor ou numa sessão em Nuvem), pare e diga ao analista:
+"Abra uma conversa nova na aba Code, em Local, escolha a pasta Documentos e cole o pedido de novo." Baixar na
+Nuvem deixa a pasta fora do computador dele.
 
 ### Baixar a pasta (todas as IAs, sem precisar de git)
 

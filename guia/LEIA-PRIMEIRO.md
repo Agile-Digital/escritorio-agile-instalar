@@ -1,0 +1,96 @@
+# Guia do Escritório Agile
+
+**Você não precisa usar o GitHub, instalar nada de novo depois do primeiro dia nem atualizar nada.** Os agentes
+moram no servidor da Agile e chegam sempre na versão mais nova. Este repositório só serve para a sua IA baixar a
+pasta **Escritorio-Agile** uma vez.
+
+## O que é
+
+Um time de agentes de tráfego que trabalha dentro da IA que você já usa (app do Claude, Claude Code, Codex ou
+Gemini). Você pede em português, como pediria a um colega, e ele lê as suas contas, monta, mostra e só mexe com o
+seu sim.
+
+| Agente | Para quê | Página |
+|---|---|---|
+| Resumo do Dia | abrir o dia: o que quebrou e o que é seu hoje | [resumo-do-dia](agentes/resumo-do-dia.md) |
+| Ronda | quem está quebrado na carteira | [ronda](agentes/ronda.md) |
+| Raio-x | uma conta inteira antes de mexer | [raio-x](agentes/raio-x.md) |
+| Subidor | subir campanha nova no Meta pela pasta do Drive | [subidor](agentes/subidor.md) |
+| Otimizador Meta | pausar, ligar e mudar verba no que já está no ar | [otimizador-meta](agentes/otimizador-meta.md) |
+| Otimizador Google | termo, palavra e verba entre campanhas | [otimizador-google](agentes/otimizador-google.md) |
+| Pré-Reunião | parecer do cliente para a reunião | [pre-reuniao](agentes/pre-reuniao.md) |
+| Pós-Reunião | ata vira combinado com dono e texto pronto | [pos-reuniao](agentes/pos-reuniao.md) |
+| Organizador | pedidos do Slack separados por agente | [organizador](agentes/organizador.md) |
+| Auditor | o que ficou esquecido e o que deu resultado | [auditor](agentes/auditor.md) |
+| Minhas regras | ver e mudar os seus números | [minhas-regras](agentes/minhas-regras.md) |
+
+## Instalar (uma vez, uns 10 minutos)
+
+1. No app do Claude, aba **Code**, abra uma conversa nova em **Local** (não em Nuvem: na Nuvem a pasta seria
+   baixada fora do seu computador). O Local pede uma pasta: escolha **Documentos**, só para instalar.
+2. Cole: `Instala o Escritório Agile: https://github.com/Agile-Digital/escritorio-agile-instalar`
+3. Ela baixa a pasta **Escritorio-Agile** para a sua pasta de usuário. Se você já tinha uma, ela vira
+   **Escritorio-Agile-backup** e nada se perde.
+4. No app do Claude: **Customize > Connectors > Adicionar conector personalizado**, nome **Agile Dash**, endereço
+   que a IA te passar. Clique em **Conectar**, entre com o e-mail e a senha do Dash e em **Autorizar**.
+   Esse login é o único passo seu.
+5. A partir daí, sempre: aba **Code**, conversa nova, **Local**, pasta **Escritorio-Agile** selecionada.
+
+## Primeiro dia
+
+1. Abra uma conversa nova na pasta e escreva `bom dia`.
+2. As boas-vindas começam sozinhas (5 minutos, quase tudo de marcar): confirma o seu nome, a sua carteira e os
+   seus números (CPL alvo, peças por conjunto e outros). Sem isso os agentes não abrem.
+3. Termine com o Resumo do Dia: `resumo do dia`.
+
+Dali em diante, a pasta guarda o que a IA aprende com você: `eu.md` (o seu jeito de trabalhar), `clientes/` (uma
+ficha por cliente) e `diario/` (o que foi feito em cada dia). Hoje isso fica no seu computador.
+
+## Mudar uma regra
+
+É na conversa, sem tela e sem formulário:
+
+- `muda o meu CPL alvo para R$ 9`
+- `quero até 6 peças por conjunto`
+- `na Drogaria X o alvo é R$ 12` (vale só para aquele cliente e fica na ficha dele)
+- `daqui pra frente, nome de campanha sempre com o mês na frente`
+- `minhas regras` mostra tudo o que vale hoje
+
+Preferência que vale para sempre a IA anota sozinha e te mostra a linha salva.
+
+## O que sempre vale
+
+- Você só vê e só mexe nos seus clientes do Dash.
+- Nada muda na conta sem o seu sim naquela conversa. A IA mostra o que vai fazer e pergunta "Confirma?".
+- Quando a IA pedir permissão para `decidir_proposta`, aprove uma vez de cada vez. **Nunca marque "sempre
+  permitir"**: é o seu sim que põe a ação na conta.
+- Campanha nova sobe pausada. Você liga quando quiser.
+- Você decide. O agente sugere o padrão da casa e avisa em uma linha quando vê risco, mas faz do seu jeito.
+
+## O que vai para a Agile
+
+As ações que você fizer nas contas, com o motivo de cada uma, e as ideias de otimização que aparecerem na conversa
+("vídeo curto traz contato mais barato aqui") vão para a Agile, para melhorar o time de todo mundo. A IA avisa em
+uma linha quando manda uma ideia.
+
+As anotações da pasta (o seu jeito de trabalhar, as fichas dos clientes e o diário) são material de trabalho da
+Agile. Hoje elas ficam no seu computador. Se passarem a ser enviadas para a Agile, você será avisado antes.
+
+Nunca cole senha, token, número de cartão ou dado de paciente na conversa. Se colar, a IA avisa e não salva.
+
+## Erros comuns
+
+| O que aparece | O que fazer |
+|---|---|
+| A IA não acha as ferramentas do Agile Dash | Confira em **Connectors** se o **Agile Dash** está conectado. Se estiver, clique em **Conectar** de novo e faça o login |
+| "Faça as boas-vindas antes" ou ferramenta recusada | Escreva `faz as boas-vindas` e termine as perguntas |
+| Os agentes não leem a pasta (não sabem quem você é) | Conversa nova, ambiente **Local**, pasta **Escritorio-Agile** selecionada |
+| A tela de login mostra "Bloqueado" | Recuse e avise a Agile. Ela só autoriza a sua IA ou o claude.ai |
+| Falta cliente ou tem cliente que não é seu | Avise a Agile: a carteira é ajustada no Dash |
+| "Acesso desligado" | A Agile liga no Dash. Avise |
+| O Subidor não lê as artes | O link tem que ser da **pasta** de artes no Google Drive, aberta para "qualquer pessoa com o link" |
+| A subida voltou como "falhou" | A IA mostra o erro em uma linha e o que fazer. Erro de permissão na conta ou na página do Meta: avise a Agile |
+| A subida demora | Leva alguns minutos. Pergunte `como está a subida?` antes de pedir de novo, para não duplicar |
+| Pediu algo que o conector ainda não faz (raio, trocar arte ou datas, separar em ABO o que já está no ar; no Google, subir ou pausar campanha, lance, teto de CPC e rede) | O agente te dá o número e o passo para fazer no Gerenciador ou no Google Ads |
+
+Dúvida que não está aqui: pergunte para a própria IA na pasta. Problema de acesso: fale com a Agile.
