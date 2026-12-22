@@ -40,7 +40,7 @@ seu sim.
 
 1. Abra uma conversa nova na pasta e escreva `bom dia`.
 2. As boas-vindas começam sozinhas (5 minutos, quase tudo de marcar): confirma o seu nome, a sua carteira e os
-   seus números (CPL alvo, peças por conjunto e outros) e testa cada ferramenta que você usa (Slack, Drive,
+   seus números (CPL alvo e outros) e testa cada ferramenta que você usa (Slack, Drive,
    ClickUp, Notion) para ver se está conectada de verdade. Sem isso os agentes não abrem.
 3. Termine com o Resumo do Dia: `resumo do dia`.
 
@@ -52,7 +52,7 @@ ficha por cliente) e `diario/` (o que foi feito em cada dia). Hoje isso fica no 
 É na conversa, sem tela e sem formulário:
 
 - `muda o meu CPL alvo para R$ 9`
-- `quero até 6 peças por conjunto`
+- `daqui pra frente, sobe sempre em ABO, conjuntos de 4`
 - `na Drogaria X o alvo é R$ 12` (vale só para aquele cliente e fica na ficha dele)
 - `daqui pra frente, nome de campanha sempre com o mês na frente`
 - `minhas regras` mostra tudo o que vale hoje

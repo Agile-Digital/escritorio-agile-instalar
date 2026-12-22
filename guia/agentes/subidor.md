@@ -11,7 +11,7 @@ pelo link que você colar na conversa.
 - `sobe a pasta <link> da Farmácia Y sem as artes 3 e 7`
 - `sobe só as artes 2 e 5 da pasta <link>, nome TESTE NATAL, R$ 20 por dia`
 - `sobe as artes novas da pasta <link> na campanha que já está no ar da Drogaria X`
-- `sobe tudo num conjunto só`
+- `sobe em ABO, conjuntos de 3 peças`
 - `liga a campanha que subiu ontem da Drogaria X`
 
 ## O que volta
@@ -24,8 +24,8 @@ pelo link que você colar na conversa.
 ## O que você pode mudar
 
 Peças (só estas ou todas menos estas, sempre na pasta original, sem copiar pasta), nome, datas, verba, texto, raio
-e a estrutura. O padrão é ABO: vários conjuntos, até 4 peças em cada (ou o seu número), a verba dividida igual e
-vídeo num conjunto próprio. Quer tudo num conjunto só, é só pedir. Sem data no bloco, ele usa a da arte; sem
+e a estrutura. O padrão segue o molde da conta: CBO, com a verba na campanha e um conjunto só. Quer ABO, é só
+pedir: ele divide em vários conjuntos, com a verba repartida e o tamanho de conjunto que você disser. Sem data no bloco, ele usa a da arte; sem
 nenhuma, o fim do mês.
 
 ## O que vale saber
