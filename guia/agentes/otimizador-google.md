@@ -31,10 +31,10 @@ Com teto de CPC, a campanha passa a Maximizar cliques com esse limite. Ele avisa
 Palavra nova entra como exata, a não ser que você peça frase ou ampla. Estratégia de lance: Maximizar
 conversões, Maximizar cliques com teto ou CPA desejado.
 
+Campanha nova é de pesquisa, criada a partir de outra da conta, com nome, verba, palavras e textos. Nasce pausada
+e não copia negativas nem extensões: confira as duas antes de ligar.
+
 ## O que você pode mudar
 
 Quantos cliques sem contato antes de negativar um termo, e o resto dos seus números do Google em
 [Minhas regras](minhas-regras.md).
-
-Campanha nova é de pesquisa, criada a partir de outra da conta, com nome, verba, palavras e textos. Nasce pausada
-e não copia negativas nem extensões: confira as duas antes de ligar.
