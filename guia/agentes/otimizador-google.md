@@ -30,5 +30,5 @@ Quantos cliques sem contato antes de negativar um termo, e o resto dos seus núm
 
 ## Ainda não faz
 
-Subir ou pausar campanha e trocar a estratégia de lance. Ele te dá o número e o passo para fazer
+Subir ou pausar campanha, adicionar palavra exata e trocar a estratégia de lance. Ele te dá o número e o passo para fazer
 no Google Ads.

@@ -1,7 +1,8 @@
 # Otimizador Meta
 
 **Para que serve:** cuidar do que já está no ar no Meta: achar o que gasta sem trazer conversa, pausar ou ligar
-anúncio, conjunto e campanha, mudar verba, raio, datas e nomes, pelos seus números.
+anúncio, conjunto e campanha, mudar verba, raio, datas, nomes, texto e
+imagem do anúncio, pelos seus números.
 
 ## Peça assim
 
@@ -15,6 +16,8 @@ anúncio, conjunto e campanha, mudar verba, raio, datas e nomes, pelos seus núm
 - `aumenta o raio do conjunto da Drogaria X para 5 km`
 - `muda o fim do conjunto de vídeo para 31/01`
 - `renomeia a campanha para OFERTAS JANEIRO`
+- `troca o texto do anúncio da arte 3 por: <texto novo>`
+- `troca a imagem do anúncio 2 da Drogaria X pela arte nova desta pasta: <link>`
 - `sobe a verba do conjunto de vídeo da Farmácia Y para R$ 15 por dia`
 - `passa R$ 5 do conjunto A para o B, mantendo o total`
 
@@ -33,10 +36,13 @@ O CPL alvo, quantos dias esperar antes de julgar um anúncio e o gasto mínimo p
 
 ## Ainda não faz
 
-Trocar arte ou texto do anúncio e separar em ABO uma campanha que já está no ar. Ele te dá o número e o passo para
-fazer no Gerenciador. Campanha que já terminou não religa: o caminho é campanha nova pelo Subidor.
+Separar em ABO uma campanha que já está no ar, duplicar e apagar. Ele te dá o número e o passo para fazer no
+Gerenciador. Campanha que já terminou não religa: o caminho é campanha nova pelo Subidor.
 
 ## O que vale saber
 
 Raio vai de 1 a 80 km e vale para todos os pontos do mapa daquele conjunto. Data de fim no passado não vale, e o início só muda se o conjunto ainda não começou. Valem
 para conjunto ativo ou pausado.
+
+Trocar texto, título ou imagem mantém o mesmo anúncio, com o histórico de entrega. A imagem nova aparece em
+miniatura antes do seu sim. Anúncio de vídeo não troca a arte: o caminho é subir um anúncio novo.
